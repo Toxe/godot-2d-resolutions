@@ -1,3 +1,74 @@
 [gd_scene format=3 uid="uid://coesvy262tc5r"]
 
-[node name="Main" type="Node2D" unique_id=1151955234]
+[ext_resource type="Script" uid="uid://kux2304up4b4" path="res://scenes/main.gd" id="1_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://be1tdarenbkq3" path="res://assets/images/IMG_7286.png" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://ge1tmkcfxgod" path="res://assets/images/plane.png" id="2_sugp2"]
+[ext_resource type="Texture2D" uid="uid://45g8omcuxii5" path="res://assets/images/helo.png" id="3_jyhfs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o5qli"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+
+[node name="Main" type="PanelContainer" unique_id=1438516778]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_o5qli")
+script = ExtResource("1_jyhfs")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1441136197]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SubViewportContainer1" type="SubViewportContainer" parent="HBoxContainer" unique_id=760288539]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch = true
+stretch_shrink = 8
+
+[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer1" unique_id=795218708]
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(118, 132)
+render_target_update_mode = 4
+
+[node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1490800256]
+position = Vector2(-485, 60)
+texture = ExtResource("1_o5qli")
+metadata/_edit_lock_ = true
+
+[node name="Plane1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1171970935]
+position = Vector2(56, 34)
+texture = ExtResource("2_sugp2")
+
+[node name="Helo1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=379008729]
+position = Vector2(52, 74)
+texture = ExtResource("3_jyhfs")
+
+[node name="SubViewportContainer2" type="SubViewportContainer" parent="HBoxContainer" unique_id=1705908404]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer2" unique_id=421601648]
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(945, 1060)
+render_target_update_mode = 4
+
+[node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1562328166]
+position = Vector2(-8384, 241)
+scale = Vector2(8, 8)
+texture = ExtResource("1_o5qli")
+
+[node name="Plane2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport/Background" unique_id=1396941159]
+position = Vector2(1108, 8)
+texture = ExtResource("2_sugp2")
+
+[node name="Helo2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport/Background" unique_id=1523119419]
+position = Vector2(1106, 43)
+texture = ExtResource("3_jyhfs")
