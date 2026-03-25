@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://be1tdarenbkq3" path="res://assets/images/IMG_7286.png" id="1_o5qli"]
 [ext_resource type="Texture2D" uid="uid://ge1tmkcfxgod" path="res://assets/images/plane.png" id="2_sugp2"]
 [ext_resource type="Texture2D" uid="uid://45g8omcuxii5" path="res://assets/images/helo.png" id="3_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://d13dxhdsekiew" path="res://assets/images/tile_0090.png" id="5_tbgi4"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o5qli"]
 content_margin_left = 10.0
@@ -49,6 +50,10 @@ texture = ExtResource("2_sugp2")
 position = Vector2(52, 74)
 texture = ExtResource("3_jyhfs")
 
+[node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=296684592]
+position = Vector2(23, 108)
+texture = ExtResource("5_tbgi4")
+
 [node name="SubViewportContainer2" type="SubViewportContainer" parent="HBoxContainer" unique_id=1705908404]
 layout_mode = 2
 size_flags_horizontal = 3
@@ -72,3 +77,7 @@ texture = ExtResource("2_sugp2")
 [node name="Helo2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport/Background" unique_id=1523119419]
 position = Vector2(1106, 43)
 texture = ExtResource("3_jyhfs")
+
+[node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport/Background" unique_id=1818687139]
+position = Vector2(1074, 79)
+texture = ExtResource("5_tbgi4")
