@@ -29,12 +29,12 @@ theme_override_constants/separation = 10
 layout_mode = 2
 size_flags_horizontal = 3
 stretch = true
-stretch_shrink = 8
+stretch_shrink = 4
 
 [node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer1" unique_id=795218708]
 handle_input_locally = false
 canvas_item_default_texture_filter = 0
-size = Vector2i(118, 132)
+size = Vector2i(156, 175)
 render_target_update_mode = 4
 
 [node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1490800256]
@@ -43,11 +43,11 @@ texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
 [node name="Plane1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1171970935]
-position = Vector2(56, 34)
+position = Vector2(32, 34)
 texture = ExtResource("2_sugp2")
 
 [node name="Helo1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=379008729]
-position = Vector2(52, 74)
+position = Vector2(28, 74)
 texture = ExtResource("3_jyhfs")
 
 [node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=296684592]
@@ -62,20 +62,20 @@ stretch = true
 [node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer2" unique_id=421601648]
 handle_input_locally = false
 canvas_item_default_texture_filter = 0
-size = Vector2i(945, 1060)
+size = Vector2i(625, 700)
 render_target_update_mode = 4
 
 [node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1562328166]
-position = Vector2(-8384, 241)
-scale = Vector2(8, 8)
+position = Vector2(-4179, 106)
+scale = Vector2(4, 4)
 texture = ExtResource("1_o5qli")
 
 [node name="Plane2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport/Background" unique_id=1396941159]
-position = Vector2(1108, 8)
+position = Vector2(1079, 8)
 texture = ExtResource("2_sugp2")
 
 [node name="Helo2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport/Background" unique_id=1523119419]
-position = Vector2(1106, 43)
+position = Vector2(1077, 43)
 texture = ExtResource("3_jyhfs")
 
 [node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport/Background" unique_id=1818687139]
