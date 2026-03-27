@@ -5,9 +5,13 @@
 [ext_resource type="Texture2D" uid="uid://ge1tmkcfxgod" path="res://assets/images/plane.png" id="2_sugp2"]
 [ext_resource type="Texture2D" uid="uid://45g8omcuxii5" path="res://assets/images/helo.png" id="3_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://d13dxhdsekiew" path="res://assets/images/tile_0090.png" id="5_tbgi4"]
+[ext_resource type="Texture2D" uid="uid://yi0wguk85h8u" path="res://assets/images/bee_32.svg" id="6_choun"]
+[ext_resource type="Texture2D" uid="uid://ykb3q2s5tp34" path="res://assets/images/bee_16.svg" id="6_ya4ey"]
 [ext_resource type="Texture2D" uid="uid://dmi3dy2m60tco" path="res://assets/images/plane_x4.png" id="7_85g3d"]
-[ext_resource type="Texture2D" uid="uid://d2wyrpe3gaws0" path="res://assets/images/helo_4x.png" id="8_choun"]
+[ext_resource type="Texture2D" uid="uid://d2wyrpe3gaws0" path="res://assets/images/helo_x4.png" id="8_choun"]
 [ext_resource type="Texture2D" uid="uid://4x5y6kmukvxo" path="res://assets/images/tile_0090_x4.png" id="9_ya4ey"]
+[ext_resource type="Texture2D" uid="uid://btxatyvs0thyw" path="res://assets/images/bee_128.svg" id="10_choun"]
+[ext_resource type="Texture2D" uid="uid://chfvvl3lvwur8" path="res://assets/images/bee_64.svg" id="10_ya4ey"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o5qli"]
 content_margin_left = 10.0
@@ -60,6 +64,28 @@ texture = ExtResource("3_jyhfs")
 position = Vector2(23, 108)
 texture = ExtResource("5_tbgi4")
 
+[node name="Bee_1A_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=465086767]
+position = Vector2(94.75, 34)
+texture = ExtResource("6_ya4ey")
+
+[node name="Bee_1A_32" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1741646573]
+position = Vector2(129.75, 34)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_choun")
+
+[node name="Bee_1B_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1453033388]
+position = Vector2(94.75, 74)
+texture = ExtResource("6_ya4ey")
+
+[node name="Bee_1B_32" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1622309558]
+position = Vector2(129.75, 74)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_choun")
+
+[node name="Bee_1C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1478011013]
+position = Vector2(23, 134)
+texture = ExtResource("6_ya4ey")
+
 [node name="SubViewportContainer2" type="SubViewportContainer" parent="HBoxContainer" unique_id=1705908404]
 layout_mode = 2
 size_flags_horizontal = 3
@@ -89,3 +115,25 @@ texture = ExtResource("8_choun")
 [node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1818687139]
 position = Vector2(117, 422)
 texture = ExtResource("9_ya4ey")
+
+[node name="Bee_2A_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=528099950]
+position = Vector2(373, 146)
+texture = ExtResource("10_ya4ey")
+
+[node name="Bee_2A_128" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1340903788]
+position = Vector2(503, 146)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("10_choun")
+
+[node name="Bee_2B_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=658368857]
+position = Vector2(373, 282)
+texture = ExtResource("10_ya4ey")
+
+[node name="Bee_2B_128" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1108777415]
+position = Vector2(496, 282)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("10_choun")
+
+[node name="Bee_2C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=2060607740]
+position = Vector2(117, 521)
+texture = ExtResource("10_ya4ey")
