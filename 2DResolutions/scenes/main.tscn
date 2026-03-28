@@ -13,19 +13,12 @@
 [ext_resource type="Texture2D" uid="uid://btxatyvs0thyw" path="res://assets/images/bee_128.svg" id="10_choun"]
 [ext_resource type="Texture2D" uid="uid://chfvvl3lvwur8" path="res://assets/images/bee_64.svg" id="10_ya4ey"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o5qli"]
-content_margin_left = 10.0
-content_margin_top = 10.0
-content_margin_right = 10.0
-content_margin_bottom = 10.0
-
 [node name="Main" type="PanelContainer" unique_id=1438516778]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxEmpty_o5qli")
 script = ExtResource("1_jyhfs")
 metadata/_edit_lock_ = true
 
