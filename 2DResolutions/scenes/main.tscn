@@ -41,7 +41,7 @@ size = Vector2i(156, 175)
 render_target_update_mode = 4
 
 [node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1490800256]
-position = Vector2(-485, 60)
+position = Vector2(-1485, -6)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
@@ -92,7 +92,7 @@ size = Vector2i(625, 700)
 render_target_update_mode = 4
 
 [node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1562328166]
-position = Vector2(-4179, 106)
+position = Vector2(-5940, -24)
 scale = Vector2(4, 4)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
