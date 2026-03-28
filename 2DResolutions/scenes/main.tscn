@@ -54,7 +54,7 @@ position = Vector2(28, 74)
 texture = ExtResource("3_jyhfs")
 
 [node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=296684592]
-position = Vector2(23, 108)
+position = Vector2(23, 142)
 texture = ExtResource("5_tbgi4")
 
 [node name="Bee_1A_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=465086767]
@@ -76,7 +76,7 @@ scale = Vector2(0.5, 0.5)
 texture = ExtResource("6_choun")
 
 [node name="Bee_1C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1478011013]
-position = Vector2(23, 134)
+position = Vector2(23, 107)
 texture = ExtResource("6_ya4ey")
 
 [node name="SubViewportContainer2" type="SubViewportContainer" parent="HBoxContainer" unique_id=1705908404]
@@ -106,7 +106,7 @@ position = Vector2(129, 278)
 texture = ExtResource("8_choun")
 
 [node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1818687139]
-position = Vector2(117, 422)
+position = Vector2(117, 558)
 texture = ExtResource("9_ya4ey")
 
 [node name="Bee_2A_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=528099950]
@@ -128,7 +128,7 @@ scale = Vector2(0.5, 0.5)
 texture = ExtResource("10_choun")
 
 [node name="Bee_2C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=2060607740]
-position = Vector2(117, 521)
+position = Vector2(117, 413)
 texture = ExtResource("10_ya4ey")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2063356290]

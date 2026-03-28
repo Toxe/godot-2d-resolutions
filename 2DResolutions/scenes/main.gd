@@ -37,14 +37,34 @@ func _ready() -> void:
         tween.tween_property(sprite, "rotation_degrees", 360, 3).set_trans(Tween.TransitionType.TRANS_LINEAR).from(0)
         tween.set_loops()
 
-    for sprite: Sprite2D in [soldier1, soldier2, bee_1c, bee_2c]:
+    for sprite: Sprite2D in [bee_1c, bee_2c]:
         var tween := create_tween()
         var initial_position := sprite.position
-        var offset := Vector2(70, 0)
-        if sprite in [soldier2, bee_2c]:
-            offset *= 4
-        tween.tween_property(sprite, "position", initial_position + offset, 3).set_trans(Tween.TransitionType.TRANS_SINE)
+        var mult := 4.0 if sprite == bee_2c else 1.0
+        tween.tween_property(sprite, "flip_h", true, 0)
+        tween.tween_property(sprite, "position", initial_position + Vector2(100, 0) * mult, 3).set_trans(Tween.TransitionType.TRANS_SINE)
+        tween.tween_property(sprite, "flip_h", false, 0)
         tween.tween_property(sprite, "position", initial_position, 3).set_trans(Tween.TransitionType.TRANS_SINE)
+        tween.set_loops()
+
+    for sprite: Sprite2D in [soldier1, soldier2]:
+        var initial_position := sprite.position
+        var mult := 4.0 if sprite == soldier2 else 1.0
+
+        var subtween := create_tween()
+        subtween.tween_property(sprite, "position:y", initial_position.y - 20 * mult, 1.5).set_trans(Tween.TransitionType.TRANS_BOUNCE).set_ease(Tween.EASE_IN)
+        subtween.tween_property(sprite, "position:y", initial_position.y, 0.5).set_trans(Tween.TransitionType.TRANS_SINE).set_ease(Tween.EASE_IN)
+        subtween.pause()
+
+        var tween := create_tween()
+        tween.tween_property(sprite, "flip_h", false, 0)
+        tween.tween_property(sprite, "position:x", initial_position.x + 100 * mult / 6, 0.5).set_trans(Tween.TransitionType.TRANS_SINE).set_ease(Tween.EASE_IN)
+        tween.tween_property(sprite, "position:x", initial_position.x + 100 * mult, 2.5).set_trans(Tween.TransitionType.TRANS_SINE).set_ease(Tween.EASE_OUT)
+        tween.parallel().tween_subtween(subtween)
+        tween.tween_property(sprite, "flip_h", true, 0)
+        tween.tween_property(sprite, "position:x", initial_position.x + 100 * mult - 100 * mult / 6, 0.5).set_trans(Tween.TransitionType.TRANS_SINE).set_ease(Tween.EASE_IN)
+        tween.tween_property(sprite, "position:x", initial_position.x, 2.5).set_trans(Tween.TransitionType.TRANS_SINE).set_ease(Tween.EASE_OUT)
+        tween.parallel().tween_subtween(subtween)
         tween.set_loops()
 
 
