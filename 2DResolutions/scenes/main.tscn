@@ -210,3 +210,28 @@ offset_top = 674.0
 offset_right = 809.0
 offset_bottom = 708.0
 text = "Viewport: 0×0"
+
+[node name="FullscreenButton" type="Button" parent="CanvasLayer" unique_id=1485327115]
+offset_left = 1152.0
+offset_top = 667.0
+offset_right = 1259.0
+offset_bottom = 703.0
+text = "Fullscreen"
+
+[node name="SnapCheckButton1" type="CheckButton" parent="CanvasLayer" unique_id=1286694839]
+offset_left = 947.0
+offset_top = 595.0
+offset_right = 1267.0
+offset_bottom = 631.0
+text = "Snap 2D Transforms to Pixel"
+
+[node name="SnapCheckButton2" type="CheckButton" parent="CanvasLayer" unique_id=1015613407]
+offset_left = 980.0
+offset_top = 631.0
+offset_right = 1267.0
+offset_bottom = 667.0
+text = "Snap 2D Vertices to Pixel"
+
+[connection signal="pressed" from="CanvasLayer/FullscreenButton" to="." method="_on_fullscreen_button_pressed"]
+[connection signal="toggled" from="CanvasLayer/SnapCheckButton1" to="." method="_on_snap_check_button_1_toggled"]
+[connection signal="toggled" from="CanvasLayer/SnapCheckButton2" to="." method="_on_snap_check_button_2_toggled"]

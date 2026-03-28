@@ -71,3 +71,20 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
     viewport_size_label1.text = "Viewport: %d×%d (stretch ×%d)" % [sub_viewport1.size.x, sub_viewport1.size.y, sub_viewport_container1.stretch_shrink]
     viewport_size_label2.text = "Viewport: %d×%d" % [sub_viewport2.size.x, sub_viewport2.size.y]
+
+
+func _on_fullscreen_button_pressed() -> void:
+    if DisplayServer.window_get_mode() != DisplayServer.WindowMode.WINDOW_MODE_WINDOWED:
+        DisplayServer.window_set_mode(DisplayServer.WindowMode.WINDOW_MODE_WINDOWED)
+    else:
+        DisplayServer.window_set_mode(DisplayServer.WindowMode.WINDOW_MODE_FULLSCREEN)
+
+
+func _on_snap_check_button_1_toggled(toggled_on: bool) -> void:
+    sub_viewport1.snap_2d_transforms_to_pixel = toggled_on
+    sub_viewport2.snap_2d_transforms_to_pixel = toggled_on
+
+
+func _on_snap_check_button_2_toggled(toggled_on: bool) -> void:
+    sub_viewport1.snap_2d_vertices_to_pixel = toggled_on
+    sub_viewport2.snap_2d_vertices_to_pixel = toggled_on
