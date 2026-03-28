@@ -1,21 +1,27 @@
 extends Control
 
-@onready var plane1: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Plane1
-@onready var plane2: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Plane2
-@onready var helo1: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Helo1
-@onready var helo2: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Helo2
-@onready var soldier1: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Soldier1
-@onready var soldier2: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Soldier2
-@onready var bee_1a_16: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Bee_1A_16
-@onready var bee_1a_32: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Bee_1A_32
-@onready var bee_1b_16: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Bee_1B_16
-@onready var bee_1b_32: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Bee_1B_32
-@onready var bee_1c: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport/Bee_1C
-@onready var bee_2a_64: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Bee_2A_64
-@onready var bee_2a_128: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Bee_2A_128
-@onready var bee_2b_64: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Bee_2B_64
-@onready var bee_2b_128: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Bee_2B_128
-@onready var bee_2c: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport/Bee_2C
+@onready var sub_viewport_container1: SubViewportContainer = $HBoxContainer/SubViewportContainer1
+@onready var sub_viewport1: SubViewport = $HBoxContainer/SubViewportContainer1/SubViewport1
+@onready var sub_viewport2: SubViewport = $HBoxContainer/SubViewportContainer2/SubViewport2
+@onready var viewport_size_label1: Label = $CanvasLayer/ViewportSizeLabel1
+@onready var viewport_size_label2: Label = $CanvasLayer/ViewportSizeLabel2
+
+@onready var plane1: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Plane1
+@onready var plane2: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Plane2
+@onready var helo1: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Helo1
+@onready var helo2: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Helo2
+@onready var soldier1: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Soldier1
+@onready var soldier2: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Soldier2
+@onready var bee_1a_16: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1A_16
+@onready var bee_1a_32: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1A_32
+@onready var bee_1b_16: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1B_16
+@onready var bee_1b_32: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1B_32
+@onready var bee_1c: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1C
+@onready var bee_2a_64: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2A_64
+@onready var bee_2a_128: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2A_128
+@onready var bee_2b_64: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2B_64
+@onready var bee_2b_128: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2B_128
+@onready var bee_2c: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2C
 
 
 func _ready() -> void:
@@ -39,3 +45,8 @@ func _ready() -> void:
         tween.tween_property(sprite, "offset", offset, 3).set_trans(Tween.TransitionType.TRANS_SINE)
         tween.tween_property(sprite, "offset", Vector2(0, 0), 3).set_trans(Tween.TransitionType.TRANS_SINE)
         tween.set_loops()
+
+
+func _process(_delta: float) -> void:
+    viewport_size_label1.text = "Viewport: %d×%d (stretch ×%d)" % [sub_viewport1.size.x, sub_viewport1.size.y, sub_viewport_container1.stretch_shrink]
+    viewport_size_label2.text = "Viewport: %d×%d" % [sub_viewport2.size.x, sub_viewport2.size.y]

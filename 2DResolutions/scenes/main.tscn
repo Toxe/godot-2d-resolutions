@@ -34,48 +34,48 @@ stretch = true
 stretch_shrink = 4
 metadata/_edit_lock_ = true
 
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer1" unique_id=795218708]
+[node name="SubViewport1" type="SubViewport" parent="HBoxContainer/SubViewportContainer1" unique_id=795218708]
 handle_input_locally = false
 canvas_item_default_texture_filter = 0
 size = Vector2i(156, 175)
 render_target_update_mode = 4
 
-[node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1490800256]
+[node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1490800256]
 position = Vector2(-485, 60)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
-[node name="Plane1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1171970935]
+[node name="Plane1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1171970935]
 position = Vector2(32, 34)
 texture = ExtResource("2_sugp2")
 
-[node name="Helo1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=379008729]
+[node name="Helo1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=379008729]
 position = Vector2(28, 74)
 texture = ExtResource("3_jyhfs")
 
-[node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=296684592]
+[node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=296684592]
 position = Vector2(23, 108)
 texture = ExtResource("5_tbgi4")
 
-[node name="Bee_1A_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=465086767]
+[node name="Bee_1A_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=465086767]
 position = Vector2(94.75, 34)
 texture = ExtResource("6_ya4ey")
 
-[node name="Bee_1A_32" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1741646573]
+[node name="Bee_1A_32" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1741646573]
 position = Vector2(129.75, 34)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("6_choun")
 
-[node name="Bee_1B_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1453033388]
+[node name="Bee_1B_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1453033388]
 position = Vector2(94.75, 74)
 texture = ExtResource("6_ya4ey")
 
-[node name="Bee_1B_32" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1622309558]
+[node name="Bee_1B_32" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1622309558]
 position = Vector2(129.75, 74)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("6_choun")
 
-[node name="Bee_1C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport" unique_id=1478011013]
+[node name="Bee_1C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1478011013]
 position = Vector2(23, 134)
 texture = ExtResource("6_ya4ey")
 
@@ -85,48 +85,128 @@ size_flags_horizontal = 3
 stretch = true
 metadata/_edit_lock_ = true
 
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer2" unique_id=421601648]
+[node name="SubViewport2" type="SubViewport" parent="HBoxContainer/SubViewportContainer2" unique_id=421601648]
 handle_input_locally = false
 canvas_item_default_texture_filter = 0
 size = Vector2i(625, 700)
 render_target_update_mode = 4
 
-[node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1562328166]
+[node name="Background" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1562328166]
 position = Vector2(-4179, 106)
 scale = Vector2(4, 4)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
-[node name="Plane2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1396941159]
+[node name="Plane2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1396941159]
 position = Vector2(137, 138)
 texture = ExtResource("7_85g3d")
 
-[node name="Helo2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1523119419]
+[node name="Helo2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1523119419]
 position = Vector2(129, 278)
 texture = ExtResource("8_choun")
 
-[node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1818687139]
+[node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1818687139]
 position = Vector2(117, 422)
 texture = ExtResource("9_ya4ey")
 
-[node name="Bee_2A_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=528099950]
+[node name="Bee_2A_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=528099950]
 position = Vector2(373, 146)
 texture = ExtResource("10_ya4ey")
 
-[node name="Bee_2A_128" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1340903788]
+[node name="Bee_2A_128" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1340903788]
 position = Vector2(503, 146)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("10_choun")
 
-[node name="Bee_2B_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=658368857]
+[node name="Bee_2B_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=658368857]
 position = Vector2(373, 282)
 texture = ExtResource("10_ya4ey")
 
-[node name="Bee_2B_128" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=1108777415]
+[node name="Bee_2B_128" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1108777415]
 position = Vector2(496, 282)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("10_choun")
 
-[node name="Bee_2C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=2060607740]
+[node name="Bee_2C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=2060607740]
 position = Vector2(117, 521)
 texture = ExtResource("10_ya4ey")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2063356290]
+
+[node name="Label1" type="RichTextLabel" parent="CanvasLayer" unique_id=220789855]
+offset_left = 70.0
+offset_top = 10.0
+offset_right = 226.0
+offset_bottom = 44.0
+bbcode_enabled = true
+text = "[b]Pixel Sprites[/b]"
+horizontal_alignment = 1
+
+[node name="Label2" type="RichTextLabel" parent="CanvasLayer" unique_id=1501552273]
+offset_left = 375.0
+offset_top = 10.0
+offset_right = 561.0
+offset_bottom = 44.0
+bbcode_enabled = true
+text = "[b]Vector Sprites[/b]"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="CanvasLayer" unique_id=1827466307]
+offset_left = 336.0
+offset_top = 44.0
+offset_right = 420.0
+offset_bottom = 78.0
+text = "normal"
+
+[node name="Label4" type="Label" parent="CanvasLayer" unique_id=801528290]
+offset_left = 476.0
+offset_top = 44.0
+offset_right = 606.0
+offset_bottom = 78.0
+text = "double size"
+
+[node name="Label5" type="RichTextLabel" parent="CanvasLayer" unique_id=510115792]
+offset_left = 702.0
+offset_top = 10.0
+offset_right = 858.0
+offset_bottom = 44.0
+bbcode_enabled = true
+text = "[b]Pixel Sprites[/b]"
+horizontal_alignment = 1
+
+[node name="Label6" type="RichTextLabel" parent="CanvasLayer" unique_id=1453135914]
+offset_left = 1001.0
+offset_top = 10.0
+offset_right = 1187.0
+offset_bottom = 44.0
+bbcode_enabled = true
+text = "[b]Vector Sprites[/b]"
+horizontal_alignment = 1
+
+[node name="Label7" type="Label" parent="CanvasLayer" unique_id=269399614]
+offset_left = 962.0
+offset_top = 44.0
+offset_right = 1046.0
+offset_bottom = 78.0
+text = "normal"
+
+[node name="Label8" type="Label" parent="CanvasLayer" unique_id=1782295783]
+offset_left = 1095.0
+offset_top = 44.0
+offset_right = 1225.0
+offset_bottom = 78.0
+text = "double size"
+
+[node name="ViewportSizeLabel1" type="Label" parent="CanvasLayer" unique_id=19824150]
+offset_left = 16.0
+offset_top = 674.0
+offset_right = 174.0
+offset_bottom = 708.0
+text = "Viewport: 0×0"
+
+[node name="ViewportSizeLabel2" type="Label" parent="CanvasLayer" unique_id=1262963688]
+offset_left = 651.0
+offset_top = 674.0
+offset_right = 809.0
+offset_bottom = 708.0
+text = "Viewport: 0×0"
