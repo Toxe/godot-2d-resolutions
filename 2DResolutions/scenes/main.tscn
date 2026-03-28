@@ -75,9 +75,15 @@ position = Vector2(129.75, 74)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("6_choun")
 
-[node name="Bee_1C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1478011013]
-position = Vector2(23, 107)
+[node name="Line1" type="Line2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=654729501]
+position = Vector2(94, 88)
+points = PackedVector2Array(0, 0, 0, 20)
+width = 2.0
+default_color = Color(1, 0, 1, 1)
+
+[node name="Bee_1C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1/Line1" unique_id=1478011013]
 texture = ExtResource("6_ya4ey")
+offset = Vector2(0, 20)
 
 [node name="SubViewportContainer2" type="SubViewportContainer" parent="HBoxContainer" unique_id=1705908404]
 layout_mode = 2
@@ -127,9 +133,15 @@ position = Vector2(496, 282)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("10_choun")
 
-[node name="Bee_2C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=2060607740]
-position = Vector2(117, 413)
+[node name="Line2" type="Line2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=478171271]
+position = Vector2(369, 352)
+points = PackedVector2Array(0, 0, 0, 80)
+width = 8.0
+default_color = Color(1, 0, 1, 1)
+
+[node name="Bee_2C" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2/Line2" unique_id=2060607740]
 texture = ExtResource("10_ya4ey")
+offset = Vector2(0, 80)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2063356290]
 

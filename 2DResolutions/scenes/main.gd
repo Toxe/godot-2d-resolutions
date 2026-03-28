@@ -16,12 +16,12 @@ extends Control
 @onready var bee_1a_32: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1A_32
 @onready var bee_1b_16: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1B_16
 @onready var bee_1b_32: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1B_32
-@onready var bee_1c: Sprite2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Bee_1C
 @onready var bee_2a_64: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2A_64
 @onready var bee_2a_128: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2A_128
 @onready var bee_2b_64: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2B_64
 @onready var bee_2b_128: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2B_128
-@onready var bee_2c: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2C
+@onready var line1: Line2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Line1
+@onready var line2: Line2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Line2
 
 
 func _ready() -> void:
@@ -32,19 +32,15 @@ func _ready() -> void:
         tween.tween_property(sprite, "scale", initial_scale * 0.5, 3).set_trans(Tween.TransitionType.TRANS_SINE)
         tween.set_loops()
 
-    for sprite: Sprite2D in [helo1, helo2, bee_1b_16, bee_1b_32, bee_2b_64, bee_2b_128]:
+    for node: Node2D in [helo1, helo2, bee_1b_16, bee_1b_32, bee_2b_64, bee_2b_128]:
         var tween := create_tween()
-        tween.tween_property(sprite, "rotation_degrees", 360, 3).set_trans(Tween.TransitionType.TRANS_LINEAR).from(0)
+        tween.tween_property(node, "rotation_degrees", 360, 3).set_trans(Tween.TransitionType.TRANS_LINEAR).from(0)
         tween.set_loops()
 
-    for sprite: Sprite2D in [bee_1c, bee_2c]:
+    for node: Node2D in [line1, line2]:
         var tween := create_tween()
-        var initial_position := sprite.position
-        var mult := 4.0 if sprite == bee_2c else 1.0
-        tween.tween_property(sprite, "flip_h", true, 0)
-        tween.tween_property(sprite, "position", initial_position + Vector2(100, 0) * mult, 3).set_trans(Tween.TransitionType.TRANS_SINE)
-        tween.tween_property(sprite, "flip_h", false, 0)
-        tween.tween_property(sprite, "position", initial_position, 3).set_trans(Tween.TransitionType.TRANS_SINE)
+        tween.tween_property(node, "rotation_degrees", -90, 3).set_trans(Tween.TransitionType.TRANS_QUAD).set_ease(Tween.EASE_IN_OUT).from(90)
+        tween.tween_property(node, "rotation_degrees", 90, 3).set_trans(Tween.TransitionType.TRANS_QUAD).set_ease(Tween.EASE_IN_OUT)
         tween.set_loops()
 
     for sprite: Sprite2D in [soldier1, soldier2]:
