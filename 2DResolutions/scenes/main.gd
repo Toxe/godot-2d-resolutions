@@ -39,11 +39,12 @@ func _ready() -> void:
 
     for sprite: Sprite2D in [soldier1, soldier2, bee_1c, bee_2c]:
         var tween := create_tween()
+        var initial_position := sprite.position
         var offset := Vector2(70, 0)
         if sprite in [soldier2, bee_2c]:
             offset *= 4
-        tween.tween_property(sprite, "offset", offset, 3).set_trans(Tween.TransitionType.TRANS_SINE)
-        tween.tween_property(sprite, "offset", Vector2(0, 0), 3).set_trans(Tween.TransitionType.TRANS_SINE)
+        tween.tween_property(sprite, "position", initial_position + offset, 3).set_trans(Tween.TransitionType.TRANS_SINE)
+        tween.tween_property(sprite, "position", initial_position, 3).set_trans(Tween.TransitionType.TRANS_SINE)
         tween.set_loops()
 
 
