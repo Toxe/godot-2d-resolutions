@@ -84,7 +84,7 @@ texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
 [node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=296684592]
-position = Vector2(23, 142)
+position = Vector2(42, 142)
 texture = ExtResource("5_tbgi4")
 
 [node name="GPUParticles2D" type="GPUParticles2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=333162382]
@@ -150,7 +150,7 @@ texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
 [node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1818687139]
-position = Vector2(117, 558)
+position = Vector2(168, 558)
 texture = ExtResource("9_ya4ey")
 
 [node name="GPUParticles2D" type="GPUParticles2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1563296768]
