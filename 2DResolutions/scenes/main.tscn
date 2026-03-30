@@ -13,6 +13,44 @@
 [ext_resource type="Texture2D" uid="uid://btxatyvs0thyw" path="res://assets/images/bee_128.svg" id="10_choun"]
 [ext_resource type="Texture2D" uid="uid://chfvvl3lvwur8" path="res://assets/images/bee_64.svg" id="10_ya4ey"]
 
+[sub_resource type="Gradient" id="Gradient_eb6dy"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_trceg"]
+gradient = SubResource("Gradient_eb6dy")
+width = 16
+height = 16
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.75)
+
+[sub_resource type="Gradient" id="Gradient_trceg"]
+offsets = PackedFloat32Array(0, 0.02173913, 0.16149068, 0.38198757, 1)
+colors = PackedColorArray(1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0.3529412, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_a8y0u"]
+gradient = SubResource("Gradient_trceg")
+width = 32
+
+[sub_resource type="Curve" id="Curve_eb6dy"]
+_limits = [0.0, 4.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 4), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_trceg"]
+width = 32
+curve = SubResource("Curve_eb6dy")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_jbj1t"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 20.0
+initial_velocity_min = 15.0
+initial_velocity_max = 25.0
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_trceg")
+color_ramp = SubResource("GradientTexture1D_a8y0u")
+
 [node name="Main" type="PanelContainer" unique_id=1438516778]
 anchors_preset = 15
 anchor_right = 1.0
@@ -45,6 +83,18 @@ position = Vector2(-1485, -6)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
+[node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=296684592]
+position = Vector2(23, 142)
+texture = ExtResource("5_tbgi4")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=333162382]
+position = Vector2(20.5, 175)
+amount = 60
+texture = SubResource("GradientTexture2D_trceg")
+lifetime = 6.0
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_jbj1t")
+
 [node name="Plane1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1171970935]
 position = Vector2(32, 34)
 texture = ExtResource("2_sugp2")
@@ -52,10 +102,6 @@ texture = ExtResource("2_sugp2")
 [node name="Helo1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=379008729]
 position = Vector2(28, 74)
 texture = ExtResource("3_jyhfs")
-
-[node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=296684592]
-position = Vector2(23, 142)
-texture = ExtResource("5_tbgi4")
 
 [node name="Bee_1A_16" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=465086767]
 position = Vector2(94.75, 34)
@@ -103,6 +149,19 @@ scale = Vector2(4, 4)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
+[node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1818687139]
+position = Vector2(117, 558)
+texture = ExtResource("9_ya4ey")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1563296768]
+position = Vector2(85, 700)
+scale = Vector2(4, 4)
+amount = 60
+texture = SubResource("GradientTexture2D_trceg")
+lifetime = 6.0
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_jbj1t")
+
 [node name="Plane2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1396941159]
 position = Vector2(137, 138)
 texture = ExtResource("7_85g3d")
@@ -110,10 +169,6 @@ texture = ExtResource("7_85g3d")
 [node name="Helo2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1523119419]
 position = Vector2(129, 278)
 texture = ExtResource("8_choun")
-
-[node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1818687139]
-position = Vector2(117, 558)
-texture = ExtResource("9_ya4ey")
 
 [node name="Bee_2A_64" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=528099950]
 position = Vector2(373, 146)
