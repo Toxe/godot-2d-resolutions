@@ -13,6 +13,26 @@
 [ext_resource type="Texture2D" uid="uid://btxatyvs0thyw" path="res://assets/images/bee_128.svg" id="10_choun"]
 [ext_resource type="Texture2D" uid="uid://chfvvl3lvwur8" path="res://assets/images/bee_64.svg" id="10_ya4ey"]
 
+[sub_resource type="Gradient" id="Gradient_dp3eg"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0ld40"]
+gradient = SubResource("Gradient_dp3eg")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_gqmmt"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.32473925, 4.9935653e-07, 1.8049032e-07, 1, 1, 0, 0, 1, 1, 0.37461746, 0.30679065, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_yc10j"]
+gradient = SubResource("Gradient_gqmmt")
+width = 6
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_0ld40"]
+polygon = PackedVector2Array(0, 6, 6, 6, 6, 8, 0, 8)
+
 [sub_resource type="Gradient" id="Gradient_eb6dy"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
@@ -50,6 +70,28 @@ initial_velocity_max = 25.0
 gravity = Vector3(0, 0, 0)
 scale_curve = SubResource("CurveTexture_trceg")
 color_ramp = SubResource("GradientTexture1D_a8y0u")
+
+[sub_resource type="Gradient" id="Gradient_jkv2x"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_jbj1t"]
+gradient = SubResource("Gradient_jkv2x")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_muem4"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.32473925, 4.9935653e-07, 1.8049032e-07, 1, 1, 0, 0, 1, 1, 0.37461746, 0.30679065, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_dp3eg"]
+gradient = SubResource("Gradient_muem4")
+width = 8
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_eb6dy"]
+polygon = PackedVector2Array(0, 24, 24, 24, 24, 32, 0, 32)
 
 [sub_resource type="Gradient" id="Gradient_a8y0u"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
@@ -119,7 +161,60 @@ position = Vector2(-1485, -6)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
+[node name="Lamp1" type="Label" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1700154271]
+offset_left = 131.0
+offset_top = 131.0
+offset_right = 142.0
+offset_bottom = 143.0
+theme_override_font_sizes/font_size = 8
+text = "💡"
+
+[node name="PointLight2D" type="PointLight2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1/Lamp1" unique_id=71345574]
+position = Vector2(5, 4)
+color = Color(1, 1, 0, 1)
+shadow_enabled = true
+shadow_filter = 2
+texture = SubResource("GradientTexture2D_0ld40")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect1" type="TextureRect" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1522698171]
+light_mask = 0
+offset_left = 133.0
+offset_top = 118.0
+offset_right = 139.0
+offset_bottom = 126.0
+texture = SubResource("GradientTexture1D_yc10j")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1/TextureRect1" unique_id=971125187]
+occluder = SubResource("OccluderPolygon2D_0ld40")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1943718161]
+light_mask = 0
+offset_left = 125.0
+offset_top = 121.0
+offset_right = 131.0
+offset_bottom = 129.0
+texture = SubResource("GradientTexture1D_yc10j")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1/TextureRect2" unique_id=20655887]
+occluder = SubResource("OccluderPolygon2D_0ld40")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=1270122250]
+light_mask = 0
+offset_left = 121.0
+offset_top = 126.0
+offset_right = 127.0
+offset_bottom = 134.0
+texture = SubResource("GradientTexture1D_yc10j")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1/TextureRect3" unique_id=834437180]
+occluder = SubResource("OccluderPolygon2D_0ld40")
+metadata/_edit_lock_ = true
+
 [node name="Soldier1" type="Sprite2D" parent="HBoxContainer/SubViewportContainer1/SubViewport1" unique_id=296684592]
+light_mask = 0
 position = Vector2(42, 142)
 texture = ExtResource("5_tbgi4")
 
@@ -185,7 +280,60 @@ scale = Vector2(4, 4)
 texture = ExtResource("1_o5qli")
 metadata/_edit_lock_ = true
 
+[node name="Lamp2" type="Label" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=953036074]
+offset_left = 524.0
+offset_top = 524.0
+offset_right = 568.0
+offset_bottom = 569.0
+theme_override_font_sizes/font_size = 32
+text = "💡"
+
+[node name="PointLight2D" type="PointLight2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2/Lamp2" unique_id=223282806]
+position = Vector2(21, 16)
+color = Color(1, 1, 0, 1)
+shadow_enabled = true
+shadow_filter = 2
+texture = SubResource("GradientTexture2D_jbj1t")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect1" type="TextureRect" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1455077286]
+light_mask = 0
+offset_left = 535.0
+offset_top = 474.0
+offset_right = 559.0
+offset_bottom = 506.0
+texture = SubResource("GradientTexture1D_dp3eg")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2/TextureRect1" unique_id=375240405]
+occluder = SubResource("OccluderPolygon2D_eb6dy")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1748121460]
+light_mask = 0
+offset_left = 500.0
+offset_top = 485.0
+offset_right = 524.0
+offset_bottom = 517.0
+texture = SubResource("GradientTexture1D_dp3eg")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2/TextureRect2" unique_id=1012963721]
+occluder = SubResource("OccluderPolygon2D_eb6dy")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1914725467]
+light_mask = 0
+offset_left = 486.0
+offset_top = 506.0
+offset_right = 510.0
+offset_bottom = 538.0
+texture = SubResource("GradientTexture1D_dp3eg")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2/TextureRect3" unique_id=1310510776]
+occluder = SubResource("OccluderPolygon2D_eb6dy")
+metadata/_edit_lock_ = true
+
 [node name="Soldier2" type="Sprite2D" parent="HBoxContainer/SubViewportContainer2/SubViewport2" unique_id=1818687139]
+light_mask = 0
 position = Vector2(168, 558)
 texture = ExtResource("9_ya4ey")
 

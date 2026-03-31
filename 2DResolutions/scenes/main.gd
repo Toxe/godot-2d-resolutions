@@ -22,6 +22,8 @@ extends Control
 @onready var bee_2b_128: Sprite2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Bee_2B_128
 @onready var line1: Line2D = $HBoxContainer/SubViewportContainer1/SubViewport1/Line1
 @onready var line2: Line2D = $HBoxContainer/SubViewportContainer2/SubViewport2/Line2
+@onready var lamp1: Label = $HBoxContainer/SubViewportContainer1/SubViewport1/Lamp1
+@onready var lamp2: Label = $HBoxContainer/SubViewportContainer2/SubViewport2/Lamp2
 
 
 func _ready() -> void:
@@ -61,6 +63,16 @@ func _ready() -> void:
         tween.tween_property(sprite, "position:x", initial_position.x + 100 * mult - 100 * mult / 6, 0.5).set_trans(Tween.TransitionType.TRANS_SINE).set_ease(Tween.EASE_IN)
         tween.tween_property(sprite, "position:x", initial_position.x, 2.5).set_trans(Tween.TransitionType.TRANS_SINE).set_ease(Tween.EASE_OUT)
         tween.parallel().tween_subtween(subtween)
+        tween.set_loops()
+
+
+    for lamp: Control in [lamp1, lamp2]:
+        var initial_position := lamp.position
+        var mult := 4.0 if lamp == lamp2 else 1.0
+
+        var tween := create_tween()
+        tween.tween_property(lamp, "position", initial_position + Vector2(12, -12) * mult, 3).set_trans(Tween.TransitionType.TRANS_SINE)
+        tween.tween_property(lamp, "position", initial_position, 3).set_trans(Tween.TransitionType.TRANS_SINE)
         tween.set_loops()
 
 
